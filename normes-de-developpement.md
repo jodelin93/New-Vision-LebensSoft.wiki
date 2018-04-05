@@ -1,5 +1,12 @@
 # Normes de développement
 
+
+## Types d'éléments à gérer sous configuration
+On donne ici la liste de ces types d'éléments (ex.: classe, page html, fichier, code java, code de test, etc.)
+
+## Nomenclature des éléments du projet
+Inscrire ici les règles de nomenclature (comment on nomme les choses: classes, variables, fichiers, etc.)
+
 PSR-0 : autoloading
 L'objectif de la PSR-0 est de rendre standard le chargement des classes afin d'éviter les "include" et "require". Ce système d'autoloading repose sur la bonne utilisation des namespaces. Voici la liste des principales règles :
 
@@ -35,11 +42,3 @@ La visibilité DOIT être déclarée sur toutes les propriétés et méthodes; a
 La structure des mots-clés de contrôle DOIT avoir un espace après eux, les méthodes et les appels de fonction NE DOIVENT PAS en avoir.
 L'ouverture des accolades pour les structures de contrôle DOIT figurer sur la même ligne, et la fermeture des accolades DOIT figurer sur la ligne suivante après le corps.
 l'ouverture des parenthèses pour les structures de contrôle NE DOIT PAS contenir d'espace après eux, la fermeture de parenthèses pour les structures de contrôle NE DOIT PAS contenir d'espace avant.
-
-## Types d'éléments à gérer sous configuration
-On donne ici la liste de ces types d'éléments (ex.: classe, page html, fichier, code java, code de test, etc.)
-
-## Nomenclature des éléments du projet
-Inscrire ici les règles de nomenclature (comment on nomme les choses: classes, variables, fichiers, etc.)
-
-Etc.
