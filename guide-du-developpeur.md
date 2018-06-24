@@ -2,14 +2,14 @@
 
 Guide du Développeur
 Comme toute équipe qui développe du logiciel doit nécessairement maintenir ou faire évoluer le logiciel nous trouvons qu’il est impératif que nous produisions un document qui servira de guide pour les éventuelles équipes ou développeurs qui vont interagir avec le code source de l’application. A l’aide de ce document les développeurs qui auront à faire la maintenance vont pouvoir être capable de faire cette maintenance le plus vite possible et le plus efficacement possible.
-Environnement de Programmation intégré(IDE) 
+# Environnement de Programmation intégré(IDE) 
 Comme Environnement de Programmation intégré nous utilisons Visual Studio Code qui est un éditeur de code source développé par Microsoft pour Windows, Linux et MacOs. Il inclut la prise en charge du débogage, du contrôle Git intégré, de la mise en évidence de la syntaxe, de l'achèvement de code intelligent, des extraits et du refactoring de code. Il est également personnalisable, de sorte que les utilisateurs peuvent modifier le thème de l'éditeur, les raccourcis clavier et les préférences. C'est gratuit et open-source, bien que le téléchargement officiel soit sous licence exclusive. 
 Visual Studio Code est basé sur Electron, une infrastructure utilisée pour déployer des applications Node.js pour le bureau exécuté sur le moteur de mise en page Blink. Dans l'enquête Stack Overflow 2018 Developer, Visual Studio Code a été classé outil d'environnement de développement le plus populaire, avec 34,9% des 75 398 répondants déclarant l'utiliser
 Pour télécharger Visual Studio Code vous pouvez cliquer sur le lien suivant 
 https://code.visualstudio.com/download
 Pour avoir accès a la documentation de l’outils, nous utilisons ce lien
 https://code.visualstudio.com/docs
-Liste des Plugins utilisé dans l’application
+# Liste des Plugins utilisé dans l’application
 JQUERY, version 3.3.1, jQuery est une bibliothèque JavaScript libre et multiplateforme créée pour faciliter l'écriture de scripts côté client dans le code HTML des pages web2
 La bibliothèque contient notamment les fonctionnalités suivantes :
 parcours et modification du DOM (y compris le support des sélecteurs CSS 1 à 3 et un support basique de XPath) ;
@@ -59,7 +59,7 @@ Compatible OS: Windows, Linux, Mac Os.
 Capacité d’espace minimum 1.5GB Hard Disk space.
 Memory : 1GB RAM.
 
-Procédure pour obtenir une copie du code
+# Procédure pour obtenir une copie du code
 Pour obtenir une copie du code de l’application, il vous suffit d’avoir une connexion internet
 •	Utiliser un navigateur
 •	Coller le lien suivant dans la barre d’url https://github.com/jodelin93/New-Vision-LebensSoft
@@ -67,7 +67,7 @@ Pour obtenir une copie du code de l’application, il vous suffit d’avoir une 
 •	Puis cliquer sur le bouton Clone or Download
 •	Le fichier ZIP sera automatiquement téléchargé sur votre appareil 
 
-Environnement de déploiement
+# Environnement de déploiement
 
 Procédure pour déployer l’exécutable
 Une fois que vous avez la copie du code sur votre appareil, la première chose qu’on doit faire est de pouvoir lancer exécutable et tester l’application. 
@@ -76,7 +76,7 @@ Le système de gestion de base données MYSQL, si ce n’est pas déjà installe
 Le serveur WEB Apache. Il faut que le service d’apache ait pu démarrer correctement sur votre appareil. Pour de plus ample information sur apache, essayer de vérifier ce lien. 
 Est-ce qu’elle compile? A-t-on toutes les composantes? Nous manque-t-il une librairie? Nos variables d’environnement ont-elles toutes été ajustées adéquatement? Bref, cette procédure sert de test pour la complétude de ce qui précède dans ce guide. Encore là, on s’attend à une liste d’étapes de type “pas-à-pas” ou simplement le nom et l’emplacement du script si cette procédure a été en partie automatisée.
 
-Architecture de l’application
+# Architecture de l’application
 
 
 
