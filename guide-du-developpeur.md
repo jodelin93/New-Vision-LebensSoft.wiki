@@ -69,12 +69,27 @@ Pour obtenir une copie du code de l’application, il vous suffit d’avoir une 
 
 # Environnement de déploiement
 
-Procédure pour déployer l’exécutable
-Une fois que vous avez la copie du code sur votre appareil, la première chose qu’on doit faire est de pouvoir lancer exécutable et tester l’application. 
-Pour se faire vous allez avoir besoin de certains composants installer sur votre appareil 
-Le système de gestion de base données MYSQL, si ce n’est pas déjà installer à distance sur un serveur, si c’est le cas. L’administrateur vous donnera les coordonnées pour accéder à la base de données 
-Le serveur WEB Apache. Il faut que le service d’apache ait pu démarrer correctement sur votre appareil. Pour de plus ample information sur apache, essayer de vérifier ce lien. 
-Est-ce qu’elle compile? A-t-on toutes les composantes? Nous manque-t-il une librairie? Nos variables d’environnement ont-elles toutes été ajustées adéquatement? Bref, cette procédure sert de test pour la complétude de ce qui précède dans ce guide. Encore là, on s’attend à une liste d’étapes de type “pas-à-pas” ou simplement le nom et l’emplacement du script si cette procédure a été en partie automatisée.
+Déployer une application signifie appliquer un procédé permettant d'installer ou mettre à jour l’application sur un environnement donné. Dans cette section on va présenter notre processus de déploiement pour LBS, tout d’abord faisons les mises au point. Ce que nous entendons par la notion de déploiement logiciel, c'est à dire l'ensemble des activités permettant d'installer l’application sur une machine et ensuite de la faire évoluer dans le temps. L'exemple de déploiement se déroule dans Lebens Mission une institution de taille moyenne, son système informatique est constitué de dizaines de machines hétérogènes (PC, stations de travail, des Macs, des ordinateurs portables, des serveurs, etc..) réparties en plusieurs bureaux. L’institution travaille dans quatre secteur (Orphelinat, Micro-Crédit, Habitat, Parrainage) nous aurions pu disposer d’un serveur pour chaque branche. Mais pour l’instant Lebens Mission est constituée d'un ensemble de bureaux réunis autour d'un serveur principal.
+Vu que LBS est une application WEB. La gestion de l'environnement logiciel de l'entreprise est réalisée de la manière suivante. Le serveur principal se charge de fournir l'ensemble de services pouvant être accédés à partir d’un appareil selon le droit d’accès. De cette façon l'entreprise s'assure que toutes les données sont cohérentes. L'un des intérêts de centraliser les données au niveau de l'entreprise, c'est de pouvoir le planifier. 
+A la fin de chaque itération de développement, nous livrons le travail réalisé sur une instance de l’application en préproduction. Cette instance sert à la réalisation des tests de recette à partir de données fictives ou d’une copie des données de production. Lorsque les tests sont concluants, nous décidons ensemble de déployer le code depuis l’environnement de préproduction jusque sur l’environnement de production. L’environnement de production est l’environnement réellement utilisé par le client.
+###Serveur de développement 
+Notre application est développée par plusieurs développeurs, ainsi chaque fonctionnalité après développement sont envoyés sur un repository principale ainsi nous avons toutes les fonctionnalités dans un seul machine endroit. Il vous suffit d’avoir un compte sur GitHub, par la suite l’administrateur du projet va vous ajouter comme collaborateur au sein du projet.
+###Serveur de test
+Une fois les fonctionnalités sont développées, on les déploie sur un autre serveur déjà configuré, sur lequel on effectue les différents scenarios de test et aussi fusionner avec les fonctionnalités ont été développées dans les itérations précédentes. Ainsi le client va tester toutes les fonctionnalités comme s’il était sur son site de production avec des données réelles. 
+###Serveur de production
+Toutes les fonctionnalités sont testées et validées par le client, on les déploie sur le serveur de production chez le client qui lui-même est déjà configuré pour recevoir l’application.
+## Les étapes du déploiement 
+Configuration La première activité que l'on associe au déploiement concerne la configuration et l’application. L'activité est composée elle-même de sous activités. Son objectif est de mettre à disposition du client une application Opérationnelle. Pour cela, il faut d'abord configurer l'application, c'est à dire spécifier les fonctionnalités attendues et les contraintes à respecter.
+Mise en Marche L'activité d'installation, comme son nom l'indique, a pour but de mettre en marche l’application sur le serveur du client puis il y a éventuellement une activité de configuration et enfin l'installation proprement dite
+
+
+#Procédure pour déployer l’exécutable
+Sur chacun de ces environnements de déploiement certains composant sont important d’être déjà installés et paramétrés sur le serveur.
+Apache le serveur Web
+MySQL le système de gestion de base de données
+PHP notre interpréteur de script PHP
+Les différents plugins qu’on a mentionné dans la partie, outils.
+Puis à travers un compte FTP on peut facilement transférer le dossier contenant l’application sur le serveur voulu.
 
 # Architecture de l’application
 
