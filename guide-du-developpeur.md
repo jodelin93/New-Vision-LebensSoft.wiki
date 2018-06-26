@@ -92,7 +92,34 @@ Les différents plugins qu’on a mentionné dans la partie, outils.
 Puis à travers un compte FTP on peut facilement transférer le dossier contenant l’application sur le serveur voulu.
 
 # Architecture de l’application
+LBS a une architecture Client-Serveur, une application d’architecture client-serveur fonctionne ainsi Le dialogue entre les applications peut se résumer par :
+Le client demande un service au serveur
+Le serveur réalise ce service et renvoie le résultat au client
+Un des principes fondamentaux est que le serveur réalise un traitement pour le client.
+Les ressources sont centralisées.
+• Un ou plusieurs serveurs sont dédiés au partage de ces ressources et en assurent la sécurité
+• Les postes clients, en principe, ne partagent pas de ressources, ils utilisent celles qui sont 
+Offertes par le serveur.
 
+# Nous avons opté pour cette architecture, parce que ça présente beaucoup d’avantage tels :
+•	Serveurs à dimensionner suivant la taille du réseau et le nombre de clients.
+•	Véritable politique de sécurité
+•	Fonctions avancées pour les utilisateurs comme par exemple les profils qui permettent à un utilisateur de retrouver son environnement de travail sur différentes machines.
+•	Ressources toujours disponibles pour les utilisateurs.
+•	Les sauvegardes de données sont centralisées
+•	Un administrateur gère le fonctionnement du réseau et les utilisateurs n'ont pas à s'en préoccuper
+# Cette architecture ne comporte pas que des avantages il y a aussi des inconvénients
+•	Mise en place beaucoup plus lourde qu'un simple "poste à poste"
+•	Nécessite la présence d'un administrateur
+•	Coût est évidemment plus élevé puisqu'il faut la présence d'un ou de plusieurs serveurs.
+•	Si un serveur tombe en panne, ses ressources ne sont plus disponibles. Il faut donc prévoir des solutions plus ou moins complexes, plus ou moins onéreuses, pour assurer un fonctionnement au moins minimum en cas de panne.
+# Fonctionnement au niveau des Données
+Le serveur assure des tâches de gestion, stockage et de traitement de données. C'est le cas le plus connu de client-serveur est qui est utilisé par tous les grands SGBD :
+Sur les clients, un logiciel d'accès est installé permettant d'accéder à la base de données du serveur. Tous les traitements sur les données sont effectués sur le serveur qui renvoie les informations demandées par le client
+# Fonctionnement au niveau de la présentation
+Dans ce cas la présentation des pages affichées par le client est intégralement prise en charge par le serveur. Cette organisation présente l'inconvénient de générer un fort trafic réseau.
+# Fonctionnement au niveau du traitement
+Ces traitements peuvent être réalisés par des programmes installés sur des serveurs mais également intégrés dans des bases de données (triggers, procédures stockées), dans ce cas, la partie donnée et traitement sont intégrés.
 
 
 
