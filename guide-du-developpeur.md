@@ -100,6 +100,8 @@ Les ressources sont centralisées.
 • Un ou plusieurs serveurs sont dédiés au partage de ces ressources et en assurent la sécurité
 • Les postes clients, en principe, ne partagent pas de ressources, ils utilisent celles qui sont 
 Offertes par le serveur.
+
+Cliquer sur le lien pour voir l'image de l'architecture réseau de l’application.
 https://drive.google.com/file/d/1KSfmAfm9KgQcyHlE85T0ekgeVnC6Tpiu/view
 
 
