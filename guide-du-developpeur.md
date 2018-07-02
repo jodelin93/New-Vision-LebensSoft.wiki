@@ -100,7 +100,8 @@ Les ressources sont centralisées.
 • Un ou plusieurs serveurs sont dédiés au partage de ces ressources et en assurent la sécurité
 • Les postes clients, en principe, ne partagent pas de ressources, ils utilisent celles qui sont 
 Offertes par le serveur.
-<img src="love.jpg"/>
+drive.google.com/file/d/1KSfmAfm9KgQcyHlE85T0ekgeVnC6Tpiu/view?usp=sharing
+
 
 # Nous avons opté pour cette architecture, parce que ça présente beaucoup d’avantage tels :
 •	Serveurs à dimensionner suivant la taille du réseau et le nombre de clients.
